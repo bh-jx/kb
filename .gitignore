@@ -1,0 +1,5 @@
+# 这个仓库只放网页，本地脚本和密钥不进版本库
+settings.json
+update.ps1
+log.txt
+*.cmd
